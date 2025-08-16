@@ -1,0 +1,31 @@
+body {
+  background-color: #2a595e;
+  
+
+  color: #e3e2e6;
+  background-attachment: fixed;
+}
+
+.bg-glass {
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  background-color: rgba(17, 25, 40, 0.75);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.125);
+}
+
+@media screen and (max-width: 768px) {
+  .qut-width {
+    width: 275px;
+  }
+}
+@media screen and (min-width: 769px) {
+  .qut-width {
+    width: 600px;
+  }
+}
+
+.btn-outline-warning {
+  --bs-btn-hover-color: rgb(17, 25, 40);
+  --bs-btn-active-color: rgb(17, 25, 40);
+}
